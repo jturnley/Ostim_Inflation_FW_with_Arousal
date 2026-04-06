@@ -1,0 +1,69 @@
+{
+  "modName": "OStimInflationFW",
+  "displayName": "OStim Inflation FW",
+  "minMcmVersion": 1,
+  "pages": [
+    {
+      "pageDisplayName": "General",
+      "content": [
+        { "type": "header", "text": "General Settings" },
+        { "id": "bEnabled:General", "type": "toggle", "text": "Enabled", "help": "Master toggle for all inflation.", "valueOptions": { "sourceType": "ModSettingBool" } },
+        { "id": "bAffectPlayer:General", "type": "toggle", "text": "Affect Player", "help": "Apply inflation to player.", "valueOptions": { "sourceType": "ModSettingBool" } },
+        { "id": "bAffectNPC:General", "type": "toggle", "text": "Affect NPCs", "help": "Apply inflation to NPCs.", "valueOptions": { "sourceType": "ModSettingBool" } },
+        { "id": "bDebugMode:General", "type": "toggle", "text": "Debug Mode", "help": "Enable debug logging.", "valueOptions": { "sourceType": "ModSettingBool" } }
+      ]
+    },
+    {
+      "pageDisplayName": "Orgasm",
+      "content": [
+        { "type": "header", "text": "Orgasm Inflation — All Bodies" },
+        { "id": "bOrgasmInflation:Orgasm", "type": "toggle", "text": "Enable Orgasm Inflation", "help": "Inflates belly when the penetrating actor orgasms.", "valueOptions": { "sourceType": "ModSettingBool" } },
+        { "id": "bOrgRequireSchlong:Orgasm", "type": "toggle", "text": "Require Schlong", "help": "Only apply if penetrating actor has a schlong.", "valueOptions": { "sourceType": "ModSettingBool" } },
+        { "type": "header", "text": "Inflation Amount Per Orgasm" },
+        { "id": "fOrgBellyAmount:Orgasm", "type": "slider", "text": "Belly", "help": "Belly inflation per orgasm received.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 1.0, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fOrgBellyMidAmount:Orgasm", "type": "slider", "text": "Belly (Mid)", "help": "Mid-belly inflation per orgasm received.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 1.0, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fOrgBellyUnderAmount:Orgasm", "type": "slider", "text": "Belly (Under)", "help": "Lower belly inflation per orgasm received.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 2.0, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fOrgBellyPregnancyAmount:Orgasm", "type": "slider", "text": "Belly (Pregnancy Shape)", "help": "Rounded pregnancy-shape belly inflation per orgasm received.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 0.6, "step": 0.01, "formatString": "{2}" } }
+      ]
+    },
+    {
+      "pageDisplayName": "Arousal",
+      "content": [
+        { "type": "header", "text": "Arousal Inflation" },
+        { "id": "bArousalInflation:Arousal", "type": "toggle", "text": "Enable Arousal Inflation", "help": "Scale body morphs based on excitement during scenes. Removed when the scene ends.", "valueOptions": { "sourceType": "ModSettingBool" } },
+        { "id": "fSceneUpdateInterval:Arousal", "type": "slider", "text": "Update Interval", "help": "Seconds between arousal updates. Lower is smoother.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 1.0, "max": 30.0, "step": 1.0, "formatString": "{0}" } },
+
+        { "type": "header", "text": "Breasts — All Bodies" },
+        { "id": "fArousalBreastMax:Arousal", "type": "slider", "text": "Max Breast Inflation", "help": "Maximum breast size increase at 100 excitement.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 0.05, "step": 0.01, "formatString": "{2}" } },
+
+        { "type": "header", "text": "Nipples — CBBE / 3BA / GT Softbody" },
+        { "id": "fArousalNipplePerkinessMax:Arousal", "type": "slider", "text": "Max Perkiness", "help": "Maximum nipple perkiness at 100 excitement. Uses NipplePerkiness morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 0.5, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalNippleLengthMax:Arousal", "type": "slider", "text": "Max Length", "help": "Maximum nipple length at 100 excitement. Uses NippleLength morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 0.35, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalNipplePuffyMax:Arousal", "type": "slider", "text": "Max Puffiness", "help": "Maximum nipple puffiness at 100 excitement. Uses NipplePuffy_v2 morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 0.5, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalNipBGoneStart:Arousal", "type": "slider", "text": "Nipples Gone (Starting Value)", "help": "How hidden nipples appear at 0% arousal. Drops to fully visible at max excitement. 3BA only. Uses NipBGone morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 1.0, "step": 0.01, "formatString": "{2}" } },
+
+        { "type": "header", "text": "Labia — 3BA / GT Softbody" },
+        { "id": "fArousalLabiaPuffyMax:Genitals", "type": "slider", "text": "Max Puffiness", "help": "Maximum labia puffiness at 100 excitement. Uses Labiapuffyness morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 1.0, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalLabiaMorePuffyMax:Genitals", "type": "slider", "text": "Max Puffiness (Extra)", "help": "Maximum extra labia puffiness at 100 excitement. Uses LabiaMorePuffyness_v2 morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 1.0, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalLabiaProtrude1Max:Genitals", "type": "slider", "text": "Max Protrusion", "help": "Maximum labia protrusion at 100 excitement. Uses Labiaprotrude morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 1.0, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalLabiaSpreadMax:Genitals", "type": "slider", "text": "Max Spread", "help": "Maximum labia spread at 100 excitement. Uses Labiaspread morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 0.5, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalClitMax:Genitals", "type": "slider", "text": "Max Clitoris", "help": "Maximum clitoris size at 100 excitement. Uses Clit morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 1.0, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalClitSwellMax:Genitals", "type": "slider", "text": "Max Clit Swell", "help": "Maximum clit swell at 100 excitement. Uses ClitSwell_v2 morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 1.0, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalLabiaBulgogiMax:Genitals", "type": "slider", "text": "Max Labia Bulgogi", "help": "Maximum labia bulgogi at 100 excitement. Uses LabiaBulgogi_v2 morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 0.5, "step": 0.01, "formatString": "{2}" } },
+        { "id": "fArousalNeatStart:Genitals", "type": "slider", "text": "Genitals Open/Closed", "help": "How closed the labia appear at 0% arousal. Drops to fully open at max excitement. Uses LabiaNeat_v2 morph.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.0, "max": 1.0, "step": 0.01, "formatString": "{2}" } }
+      ]
+    },
+    {
+      "pageDisplayName": "Deflation",
+      "content": [
+        { "type": "header", "text": "Post-Scene Deflation — All Bodies" },
+        { "id": "bDeflationEnabled:Deflation", "type": "toggle", "text": "Enable Deflation", "help": "Gradually remove orgasm belly inflation after scenes end.", "valueOptions": { "sourceType": "ModSettingBool" } },
+        { "id": "fDeflationRate:Deflation", "type": "slider", "text": "Deflation Rate", "help": "Amount of inflation removed per deflation tick.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 0.001, "max": 0.1, "step": 0.001, "formatString": "{3}" } },
+        { "id": "fDeflationInterval:Deflation", "type": "slider", "text": "Deflation Interval", "help": "Seconds between deflation ticks.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 5.0, "max": 120.0, "step": 5.0, "formatString": "{0}" } },
+        { "id": "fDeflationDelay:Deflation", "type": "slider", "text": "Deflation Delay", "help": "Seconds to wait after a scene ends before deflation begins.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 10.0, "max": 300.0, "step": 10.0, "formatString": "{0}" } },
+        { "type": "header", "text": "Mid-Scene Deflation" },
+        { "id": "fRapidDeflationTime:Deflation", "type": "slider", "text": "Rapid Deflation Time", "help": "Seconds to deflate belly when penetration action stops mid-scene.", "valueOptions": { "sourceType": "ModSettingFloat", "min": 1.0, "max": 60.0, "step": 1.0, "formatString": "{0}" } }
+      ]
+    }
+  ]
+}

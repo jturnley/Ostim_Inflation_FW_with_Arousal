@@ -1,0 +1,16 @@
+# IDE / tool config
+.claude/
+
+# Compiled Papyrus scripts (build output — not distributed in source repo)
+*.pex
+Data/Scripts/*.pex
+
+# Backup and temp files
+*.bak
+*.tmp
+*~
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
